@@ -1,0 +1,6 @@
+{
+  "appId":"com.cybernex.crafttrace",
+  "appName":"CyberNex CraftTrace",
+  "webDir":"www",
+  "server":{"androidScheme":"https"}
+}

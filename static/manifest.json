@@ -1,0 +1,10 @@
+{
+  "name":"CyberNex CraftTrace",
+  "short_name":"CraftTrace",
+  "start_url":"/",
+  "display":"standalone",
+  "background_color":"#f7f4ee",
+  "theme_color":"#071a2f",
+  "description":"Professional artisan marketplace with authentication and product traceability.",
+  "icons":[{"src":"/static/icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

@@ -1,0 +1,3 @@
+BUYER buyer@cybernex.local / Buyer@1234
+SELLER seller@cybernex.local / Seller@1234
+VERIFY CNX-IND-001
